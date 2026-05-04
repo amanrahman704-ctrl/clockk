@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="Digital clock">
+      <section class="card">
+        <header class="card__header">
+          <div>
+            <div class="label">Digital Clock</div>
+            <div id="date" class="date" aria-live="polite">—</div>
+          </div>
+          <div class="controls">
+            <button id="toggle-format" class="btn" type="button" aria-pressed="false">
+              24h
+            </button>
+          </div>
+        </header>
+
+        <div class="clock" aria-live="polite" aria-atomic="true">
+          <span id="time" class="time">--:--:--</span>
+          <span id="ampm" class="ampm" aria-label="AM/PM"></span>
+        </div>
+
+        <footer class="card__footer">
+          <div id="tz" class="tz">—</div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
